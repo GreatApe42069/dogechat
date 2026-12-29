@@ -122,4 +122,4 @@ The same **dogechat-unsigned.ipa** works perfectly:
 - [AltStore Official Site](https://altstore.io/)
 - [GitHub Release Page](https://github.com/GreatApe42069/dogechat/releases/tag/ios-latest-unsigned)
 - [Main README](README.md)
-- [App Store Version](https://apps.apple.com/us/app/dogechat-mesh/id6748219622)
+- App Store: Possibly Coming Soon
